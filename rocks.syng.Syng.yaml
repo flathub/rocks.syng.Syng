@@ -82,8 +82,8 @@ modules:
       - pip3 install --prefix=/app yt_dlp_ejs*.whl
     sources:
       - type: file
-        url: https://github.com/yt-dlp/ejs/releases/download/0.8.0/yt_dlp_ejs-0.8.0-py3-none-any.whl
-        sha256: 79300e5fca7f937a1eeede11f0456862c1b41107ce1d726871e0207424f4bdb4
+        url: https://github.com/yt-dlp/ejs/releases/download/0.9.0/yt_dlp_ejs-0.9.0-py3-none-any.whl
+        sha256: 26645e3c6ef8cf9fe1ecd99fbbc56c4e2571ee00d0e405bf042b8ceeed55659b
 
   - name: yt-dlp
     no-autogen: true
@@ -95,8 +95,8 @@ modules:
       - install yt-dlp /app/bin
     sources:
       - type: archive
-        url: https://github.com/yt-dlp/yt-dlp/releases/download/2026.10.26/yt-dlp.tar.gz
-        sha256: 21f942d258d25cc4e60b4982a25c423460f0bebb835f38e6dfd1fcb140087f95
+        url: https://github.com/yt-dlp/yt-dlp/releases/download/2026.12.12/yt-dlp.tar.gz
+        sha256: 8376e3b29d340851a8e17fe1d061dc78c9e9ff137f0e3bc21581105039acec25
 
   - name: libass
     cleanup:
@@ -210,16 +210,16 @@ modules:
       - type: file
         only-arches:
           - x86_64
-        url: https://github.com/denoland/deno/releases/download/v2.9.8/deno-x86_64-unknown-linux-gnu.zip
-        sha256: e890975bc2549807bbcc0b584ffafda72cc7c93349dd99c80483dd784f6c4609
+        url: https://github.com/denoland/deno/releases/download/v2.9.9/deno-x86_64-unknown-linux-gnu.zip
+        sha256: 96d071a7efe3104f3aab665ea4cfd7be8268a9b0e1ecdb4648b0108da91dd909
         dest-filename: deno.zip
 
       # -------- aarch64 build --------
       - type: file
         only-arches:
           - aarch64
-        url: https://github.com/denoland/deno/releases/download/v2.9.8/deno-aarch64-unknown-linux-gnu.zip
-        sha256: d49596c20b9788cf8f5d8ddf644103d4bde56ed239753f0bdb92ba9361d51905
+        url: https://github.com/denoland/deno/releases/download/v2.9.9/deno-aarch64-unknown-linux-gnu.zip
+        sha256: 038787cef2029b4c8260abfea17bbfd7b7af2d62e023d4d629d0006848c36df1
         dest-filename: deno.zip
 
       # -------- unpack the zip --------
@@ -245,4 +245,4 @@ modules:
     sources:
       - type: git
         url: https://git.k-fortytwo.de/christofsteel/syng.git
-        commit: 87189753e71c1544ef84a3583f20862aad628aee
+        commit: 3d2c5a7d5baba44fa685f409f8d63ea3e687be0e
